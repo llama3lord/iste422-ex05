@@ -1,0 +1,1 @@
+docker push act2293/teske-ex05:latest

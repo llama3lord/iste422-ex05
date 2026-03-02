@@ -1,0 +1,11 @@
+services:
+  web:
+    image: teske-ex05
+    restart: unless-stopped
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+     - .:/app
+     - ./node_modules:/app/node_modules
+    command: npm run dev

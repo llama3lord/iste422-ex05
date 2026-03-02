@@ -1,0 +1,11 @@
+h3 {
+    text-align: left;
+    margin-left: 0;
+}
+
+.degreeDiv {
+    max-width: 70vw;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}

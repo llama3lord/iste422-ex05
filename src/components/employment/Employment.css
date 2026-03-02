@@ -1,0 +1,80 @@
+.table {
+    height: 60vh;
+    max-width: 70vw;
+    display: flex;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tableDiv {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 2vw;
+    padding-right: 2vw;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    max-width: 70vw;
+}
+
+.employmentInfo {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 2vw;
+    padding-right: 2vw;
+    padding-top: 10px;
+    margin-bottom: 20px;
+    max-width: 70vw;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: auto auto;
+    column-gap: 15px;
+    row-gap: 15px;
+    justify-content: center;
+    padding-bottom: 15px;
+}
+
+.stats > .card {
+    padding: 5px;
+    max-width: 20vw;
+    height: 20vh;
+    background-color: #D0D3D4;
+}
+
+.statValue {
+    color: #F76902;
+    font-weight: bold;
+    font-size: 25pt;
+}
+
+.statDesc {
+    font-style: italic;
+}
+
+.careersDiv {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: 15px;
+    row-gap: 15px;
+    padding-bottom: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.careerCard {
+    height: 100%;
+    padding: 5px;
+    background-color: #D0D3D4 !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.career {
+    color: #F76902;
+    font-weight: bold;
+    font-size: 25pt;
+}

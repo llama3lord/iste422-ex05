@@ -1,0 +1,30 @@
+.peopleList {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.peopleList > * {
+    flex: 1 1 200px;
+    /* shrink grow basis */
+}
+
+.peopleListItem {
+    min-height: 250px;
+    margin: 1em;
+    padding-top: 1em;
+    border: 3px solid #ddd;
+    border-radius: 15px;
+}
+
+.peopleListItem > div > img {
+    max-width: 150px;
+    cursor: pointer;
+}
+
+.centerText {
+    text-align: center;
+}
+
+.peoplePaper {
+    padding-top: 10px;
+}

@@ -1,0 +1,10 @@
+.minorsDiv {
+    max-width: 70vw;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
+
+.italic {
+    font-style: italic;
+}
